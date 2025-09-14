@@ -1,0 +1,139 @@
+1. User Authentication & Authorization
+
+Admin login with email and password.
+
+Role-based access (only admin role for now).
+
+Password reset functionality.
+
+2. Dashboard
+
+Overview of total students, teachers, classes, and subjects.
+
+Recent activities (e.g., student added, exam created).
+
+Notifications section.
+
+3. Students Management
+
+List View: Table showing Student Name, Class, Gender, DOB, Contact.
+
+Create/Edit Student:
+
+Name, Date of Birth, Gender, Address, Email, Phone, Class, Parent Info.
+
+Delete Student.
+
+Search & Filter students by name or class.
+
+Import/Export students via CSV.
+
+4. Teachers Management
+
+List View: Name, Subject, Phone, Email, Hire Date.
+
+Create/Edit Teacher:
+
+Name, Gender, Contact, Address, Email, Subjects Taught, Qualifications.
+
+Delete Teacher.
+
+Assign Teacher to Class/Subject.
+
+Search & Filter teachers.
+
+5. Classes & Subjects Management
+
+Classes:
+
+Create/Edit/Delete class.
+
+Assign Class Teacher.
+
+Subjects:
+
+Create/Edit/Delete subject.
+
+Assign subjects to classes.
+
+View all subjects under each class.
+
+6. Exams & Grades
+
+Create/Edit Exam:
+
+Name, Term, Date, Subjects.
+
+Enter Grades for students by subject.
+
+View student performance reports.
+
+Export grade sheets to PDF.
+
+7. Attendance Management
+
+Mark attendance for students daily.
+
+View attendance records by date/class.
+
+Generate monthly attendance reports.
+
+8. Timetable
+
+Create weekly timetable for each class.
+
+Assign subjects & teachers to each time slot.
+
+View timetable by class or teacher.
+
+9. Fees Management
+
+Add/Edit fee structures per class.
+
+Record fee payments for students.
+
+View payment history.
+
+Generate fee balance reports.
+
+10. Settings
+
+School information (name, logo, contact details).
+
+Academic year/term settings.
+
+Admin profile management.
+
+11. General Features
+
+Responsive design for desktop/tablet.
+
+Confirmation modals for delete actions.
+
+Pagination for large lists.
+
+Search & filter in tables.
+
+Toast notifications for success/error.
+
+Validation for all forms.
+
+API endpoints for all CRUD operations.
+
+✅ Deliverables
+
+Fully functional Laravel + React (Inertia) application.
+
+Organized file structure (Laravel MVC + Inertia components).
+
+Seeder data for testing.
+
+Documentation for running the project locally.
+
+If you give this requirements doc to an AI code generator, it will know:
+
+What models to create (Student, Teacher, Class, Subject, Exam, Grade, Attendance, Fee).
+
+What pages to build (CRUD pages for all entities, Dashboard, Reports).
+
+What APIs to generate (all CRUD + reports).
